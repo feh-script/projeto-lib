@@ -1,0 +1,21 @@
+{
+  "name": "node-lib",
+  "version": "1.0.0",
+  "description": "Biblioteca simples para calcular a diferença de tempo entre a data atual e uma data futura, retornando dias, horas e minutos restantes.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "feh.script",
+
+  "keywords": [
+    "time-difference",
+    "countdown",
+    "date-utils",
+    "javascript",
+    "nodejs",
+    "time-calculation",
+    "days-hours-minutes"],
+
+  "license": "MIT"
+}
